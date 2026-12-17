@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://login-form-animation-three/sitemap.xml
